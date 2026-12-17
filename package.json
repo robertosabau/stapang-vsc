@@ -1,17 +1,51 @@
+
 {
     "name": "stapang-language",
-    "displayName": "Stap​​ang Language Support",
-    "description": "Syntax highlighting for the Stapang programming language.",
+    "displayName": "Stapang Language Support",
+    "description": "Syntax highlighting support for the Stapang programming language.",
     "version": "0.1.0",
     "publisher": "robertosabau",
+    "license": "MIT",
+    "icon": "images/icon.png",
     "repository": {
         "type": "git",
-        "url": "https://github.com/robertosabau/stapang-vsc"
+        "url": "https://github.com/robertosabau/stapang-vsc.git"
+    },
+    "homepage": "https://github.com/robertosabau/stapang-vsc",
+    "bugs": {
+        "url": "https://github.com/robertosabau/stapang-vsc/issues"
     },
     "engines": {
         "vscode": "^1.80.0"
     },
     "categories": [
         "Programming Languages"
-    ]
+    ],
+    "keywords": [
+        "stapang",
+        "language",
+        "syntax",
+        "highlighting"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "stapang",
+                "aliases": [
+                    "Stap​​ang",
+                    "stapang"
+                ],
+                "extensions": [
+                    ".sp"
+                ]
+            }
+        ],
+        "grammars": [
+            {
+                "language": "stapang",
+                "scopeName": "source.stapang",
+                "path": "./syntaxes/stapang.tmLanguage.json"
+            }
+        ]
+    }
 }
