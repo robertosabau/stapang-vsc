@@ -30,7 +30,7 @@
         },
         {
             "name": "keyword.control.stapang",
-            "match": "\\b(if|else|while|)\\b"
+            "match": "\\b(if|else|while)\\b"
         },
         {
             "name": "support.function.stapang",
