@@ -4,31 +4,14 @@
     "description": "Syntax highlighting for the Stapang programming language.",
     "version": "0.1.0",
     "publisher": "robertosabau",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/robertosabau/stapang-vsc"
+    },
     "engines": {
         "vscode": "^1.80.0"
     },
     "categories": [
         "Programming Languages"
-    ],
-    "contributes": {
-        "languages": [
-            {
-                "id": "stapang",
-                "aliases": [
-                    "Stap​​ang",
-                    "stapang"
-                ],
-                "extensions": [
-                    ".stp"
-                ]
-            }
-        ],
-        "grammars": [
-            {
-                "language": "stapang",
-                "scopeName": "source.stapang",
-                "path": "./syntaxes/stapang.tmLanguage.json"
-            }
-        ]
-    }
+    ]
 }
